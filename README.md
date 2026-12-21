@@ -31,8 +31,6 @@ It runs in the Host, so it still works while DeepSeek Harness is minimized or in
    git clone https://github.com/ypxv/dsh-completion-chime.git $dest
    ```
 
-   If the repository is private, authenticate first with `gh auth login`, then use `gh repo clone ypxv/dsh-completion-chime $dest` instead.
-
 2. In DeepSeek Harness, open **Plugins**, choose **Add plugin**, and select the cloned `dsh-completion-chime` folder (the folder containing `package.json`). Make sure **Completion chime** is enabled.
 
 3. Ask an agent a question. The chime plays once when a completed reply finishes.

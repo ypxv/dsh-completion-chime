@@ -6,7 +6,7 @@ This guide sets up **Completion chime** for DeepSeek Harness Desktop on Windows.
 
 - Windows 10 or 11 with working audio output.
 - DeepSeek Harness Desktop `0.3.x`. This release was built and tested against `0.3.0-rc.4`.
-- Git for Windows, or the GitHub CLI (`gh`) if the repository is private.
+- Git for Windows.
 - Windows PowerShell 5.1 at `%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe`, included with Windows.
 
 The plugin is Host-only. It plays through the audio device of the PC running the DeepSeek Harness Host, not through the browser of a remote viewer.
@@ -19,13 +19,6 @@ Choose a permanent folder. Do not clone into a temporary directory, because the 
 $dest = Join-Path $env:USERPROFILE 'dsh-plugins\dsh-completion-chime'
 New-Item -ItemType Directory -Force (Split-Path $dest) | Out-Null
 git clone https://github.com/ypxv/dsh-completion-chime.git $dest
-```
-
-If the repository is private, sign in to GitHub CLI first and clone with it:
-
-```powershell
-gh auth login
-gh repo clone ypxv/dsh-completion-chime $dest
 ```
 
 Using the ZIP download from GitHub also works: extract it to the permanent folder and remember that updates will then require downloading a new copy instead of running `git pull`.
@@ -105,7 +98,7 @@ The shipped chime is an original 0.95-second, 16-bit mono PCM WAV at 44.1 kHz wi
 | Only some replies chime | That is expected: failed, cancelled, blocked, token-limited, empty, tool-only, and subagent turns are silent. |
 | Chime seems late | Windows PowerShell startup adds a short delay before playback. The turn itself is never blocked. |
 | Nothing after updating | Toggle the plugin off and on in Plugins, or restart DeepSeek Harness. |
-| `git clone` asks for credentials | The repository is private. Run `gh auth login`, then use `gh repo clone ypxv/dsh-completion-chime $dest`, or ask the repository owner for access. |
+| `git clone` fails | Confirm Git is installed and that `https://github.com/ypxv/dsh-completion-chime` opens in a browser. |
 | Plugin reports an incompatible DSH version | This release targets DSH `^0.3.0-rc.4`. Update the plugin or check its release notes for a version matching your DSH release. |
 
 If playback fails, the plugin logs a warning without interrupting the agent. Playback processes that outlive ten seconds are terminated; active ones are cleaned up when the plugin unloads.
