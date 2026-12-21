@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M18 3.6V6.4" stroke="url(#completion-chime-mark)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M18 6.5C13.9 6.5 11.4 9.6 11.4 13.8V17.9C11.4 20.1 10.5 22 8.9 23.35C8.3 23.85 8.65 24.9 9.45 24.9H26.55C27.35 24.9 27.7 23.85 27.1 23.35C25.5 22 24.6 20.1 24.6 17.9V13.8C24.6 9.6 22.1 6.5 18 6.5Z" fill="url(#completion-chime-mark)"/>
+  <path d="M15.1 27.05C15.55 28.45 16.65 29.35 18 29.35C19.35 29.35 20.45 28.45 20.9 27.05" stroke="url(#completion-chime-mark)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M9.3 11.8C7.8 13.6 7 15.8 7 18.1" stroke="url(#completion-chime-mark)" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M26.7 11.8C28.2 13.6 29 15.8 29 18.1" stroke="url(#completion-chime-mark)" stroke-width="2.2" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="completion-chime-mark" x1="8.2" y1="7" x2="29.4" y2="24.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF"/>
+      <stop offset="1" stop-color="#3F6FD8"/>
+    </linearGradient>
+  </defs>
+</svg>

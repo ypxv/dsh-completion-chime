@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Completion chime",
+    "description": "Plays a soft two-note chime on this PC when an agent finishes a reply, even while DeepSeek Harness is in the background. Windows only; silent for failed, cancelled, or subagent turns and when system audio is muted."
+  }
+}
