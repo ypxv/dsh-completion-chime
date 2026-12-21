@@ -1,4 +1,6 @@
 # Completion chime
+[![Powered by DeepSeek](https://shields.io)](https://deepseek.com)
+
 
 A local DeepSeek Harness plugin that plays a soft two-note chime on Windows when an agent finishes a reply.
 
